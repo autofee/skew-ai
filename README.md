@@ -1,2 +1,2 @@
-# skew-ai
-blogs about ai from different viewpoints
+# AI歪想
+思想一歪，有新视野。
